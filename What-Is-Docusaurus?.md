@@ -32,17 +32,6 @@ Docusaurus has tools for documentation. You can also use it to make other sites,
 
 Docusaurus is free for everyone.
 
-### Terms
-
-| Term | Meaning |
-|---|---|
-| Static-site generator | A tool that builds a website from files |
-| Markdown | A simple way to write text with formatting |
-| Single-page application (SPA) | A website where pages open fast |
-| React | A tool for building web pages |
-| MDX | Markdown with React components |
-| Plugin | An add-on that gives your site a new feature |
-
 ## Example
 
 You write a file called `welcome.md`. The file has a title and two short paragraphs. Docusaurus makes a web page from this file. Readers can open the page in a browser.
