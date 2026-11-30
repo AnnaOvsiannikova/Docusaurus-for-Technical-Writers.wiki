@@ -10,8 +10,6 @@ Docusaurus is a static-site generator. This is a tool that builds a website from
 The website works like a single-page application (SPA). This means that pages open fast when you click a link.
 Docusaurus uses React. React is a tool for building web pages.
 
-[Diagram: Markdown files → Docusaurus → website]
-
 ### What you can make
 
 Docusaurus has tools for documentation. You can also use it to make other sites, for example:
@@ -33,10 +31,6 @@ Docusaurus has tools for documentation. You can also use it to make other sites,
 - **MDX.** You can write React components inside Markdown files.
 
 Docusaurus is free for everyone.
-
-### Versions
-
-Docusaurus v1 is old. Do not use it. Use Docusaurus v2 or later. This wiki uses version 3.10.2.
 
 ### Terms
 
