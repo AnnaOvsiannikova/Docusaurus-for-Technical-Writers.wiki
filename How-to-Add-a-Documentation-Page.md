@@ -73,4 +73,4 @@ Save the file. With the preview running at the default address, open:
 http://localhost:3000/docs/contact
 ```
 
-You should see the “Contact Us” page.
+You should see the “**Contact Us**” page.
