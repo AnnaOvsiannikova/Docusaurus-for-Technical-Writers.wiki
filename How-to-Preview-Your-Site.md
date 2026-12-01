@@ -5,7 +5,7 @@ This does not publish your site online.
 
 ## Prerequisites
 
-- Complete the task Create a Docusaurus Site.
+- Complete the task [Create a Docusaurus Site](https://github.com/AnnaOvsiannikova/Docusaurus-for-Technical-Writers/wiki/How-to-Create-a-Docusaurus-Site).
 - Have a web browser installed.
 
 ## Steps
