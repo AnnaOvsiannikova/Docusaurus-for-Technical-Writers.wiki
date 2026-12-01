@@ -52,9 +52,7 @@ Your site is not published online. After you stop the preview, you can start it 
 
 ## Example
 
-Your terminal is in the folder that contains `my-website`.
-
-Open the project folder and start the preview:
+Your terminal is in the folder that contains `my-website`. Open the project folder and start the preview:
 
 ```bash
 cd my-website
