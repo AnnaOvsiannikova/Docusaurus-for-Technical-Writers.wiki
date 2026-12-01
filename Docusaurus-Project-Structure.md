@@ -28,6 +28,7 @@ my-website/
 ```
 
 The screenshot below shows a project file list on GitHub.
+
 <img width="682" height="412" alt="project file list" src="https://github.com/user-attachments/assets/a4acc3c5-e259-4b1f-800e-44bf65ea9067" />
 
 ### Content folders
