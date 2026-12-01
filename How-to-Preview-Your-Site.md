@@ -36,9 +36,9 @@ This does not publish your site online.
    ```
 
    If the browser does not open:
-* - Copy the address shown in the terminal.
-* - Paste it into your browser's address bar.
-* - Press Enter.
+- Copy the address shown in the terminal.
+- Paste it into your browser's address bar.
+- Press Enter.
 
    Use the address from your terminal if it is different from the default address.
 
