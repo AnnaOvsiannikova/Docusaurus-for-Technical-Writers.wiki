@@ -68,8 +68,7 @@ my-website/
 
 This tree shows only the files for the example.
 
-`user-guide.md` holds the guide text.
-
-`app-screen.png` is a screenshot of the app.
+* `user-guide.md` holds the guide text.
+* `app-screen.png` is a screenshot of the app.
 
 Docusaurus uses the Markdown file to make a documentation page. The screenshot can appear on that page when you add an image link to the text.
