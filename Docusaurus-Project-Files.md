@@ -1,7 +1,6 @@
 ## Summary
 
 Use this reference to find where to add content, change settings, or check generated files in your Docusaurus project.
-
 File names may be different in your project.
 
 ## Content
