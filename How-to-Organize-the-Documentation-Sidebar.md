@@ -5,8 +5,8 @@ Docusaurus can create these groups automatically from folders inside `docs`.
 
 ## Prerequisites
 
-- Complete Create a Documentation Page and Preview Your Site.
-- Use the project created in Create a Docusaurus Site. Keep its sidebar settings unchanged.
+- Complete [Create a Documentation Page](https://github.com/AnnaOvsiannikova/Docusaurus-for-Technical-Writers/wiki/How-to-Add-a-Documentation-Page) and [Preview Your Site](https://github.com/AnnaOvsiannikova/Docusaurus-for-Technical-Writers/wiki/How-to-Preview-Your-Site).
+- Use the project created in [Create a Docusaurus Site](https://github.com/AnnaOvsiannikova/Docusaurus-for-Technical-Writers/wiki/How-to-Create-a-Docusaurus-Site). Keep its sidebar settings unchanged.
 
 ## Steps
 
@@ -66,7 +66,7 @@ Docusaurus can create these groups automatically from folders inside `docs`.
    - Main Features
    - Start Here
 
-   The links use the page titles, but their default order follows the file names. `features.md` comes before `start.md`, so “Main Features” appears first. If the group does not appear, check that both files are saved inside `docs/guides`.
+   The links use the page titles, but their default order follows the file names. `features.md` comes before `start.md`, so **“Main Features”** appears first. If the group does not appear, check that both files are saved inside `docs/guides`.
 
 ## Result
 
@@ -81,4 +81,4 @@ To add another page to the same group, create `docs/guides/support.md`:
 
 Find help when you have a problem.
 ```
-Save the file and check the sidebar. “Get Support” appears after “Start Here” because `support.md` comes after `start.md`.
+Save the file and check the sidebar. **“Get Support”** appears after **“Start Here”** because `support.md` comes after `start.md`.
