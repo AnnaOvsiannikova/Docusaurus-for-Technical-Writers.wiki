@@ -4,7 +4,7 @@ Add an image to a documentation page and view it in your browser.
 
 ## Prerequisites
 
-- Complete Create a Documentation Page.
+- Complete [Create a Documentation Page](https://github.com/AnnaOvsiannikova/Docusaurus-for-Technical-Writers/wiki/How-to-Add-a-Documentation-Page).
 - Have a PNG image that you can use in your documentation.
 
 This task uses `docs/greeting.md` from the previous article.
