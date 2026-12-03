@@ -5,7 +5,7 @@ You will use Markdown, a text format with simple symbols for headings, lists, an
 
 ## Prerequisites
 
-- Complete Create a Docusaurus Site and Preview Your Site.
+- Complete [Create a Docusaurus Site](https://github.com/AnnaOvsiannikova/Docusaurus-for-Technical-Writers/wiki/How-to-Create-a-Docusaurus-Site) and [Preview Your Site](https://github.com/AnnaOvsiannikova/Docusaurus-for-Technical-Writers/wiki/How-to-Preview-Your-Site).
 - Have a text editor, such as Visual Studio Code. A text editor is an app for editing text files.
 
 This task uses your project with its default settings.
