@@ -4,7 +4,7 @@ Build your site to prepare its files for publishing. Then check the built site i
 
 ## Prerequisites
 
-- Complete Create a Docusaurus Site and Preview Your Site.
+- Complete [Create a Docusaurus Site](https://github.com/AnnaOvsiannikova/Docusaurus-for-Technical-Writers/wiki/How-to-Create-a-Docusaurus-Site) and [Preview Your Site](https://github.com/AnnaOvsiannikova/Docusaurus-for-Technical-Writers/wiki/How-to-Preview-Your-Site).
 - Save your changes to the project files.
 
 ## Steps
